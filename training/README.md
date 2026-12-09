@@ -4,7 +4,7 @@
 
 `concrete.csv` получен из `Concrete_Data.xls` набора I-Cheng Yeh, [Concrete Compressive Strength, UCI](https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength), DOI [10.24432/C5PK67](https://doi.org/10.24432/C5PK67), лицензия [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Столбцы переименованы в имена API, возраст приведён к целым дням. Все 1030 исходных строк сохранены. Дубликаты удаляются перед разделением внутри скрипта.
 
-Для воспроизведения используйте Python 3.11 и зависимости из корневого requirements.txt. Из корня авторского решения выполните:
+Для воспроизведения используйте Python 3.11 и зависимости из корневого `requirements.txt`. Из корня авторского решения выполните:
 
 ```bash
 python -m pip install -r requirements.txt
