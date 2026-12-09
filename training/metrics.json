@@ -1,0 +1,31 @@
+{
+  "source_rows": 1030,
+  "duplicate_rows_removed": 25,
+  "train_rows": 804,
+  "test_rows": 201,
+  "random_state": 42,
+  "mae_mpa": 3.693343939042279,
+  "r2": 0.9027659510467999,
+  "training_data_sha256": "88bb487473ec08d486dbcb61dc832b1b6740b4b28b7828c862c1bb9207b024e4",
+  "model_sha256": "a8face0c53281a83baa1d1cfd07ae99589577cbd5de4f4c23697476dc71bcfb4",
+  "versions": {
+    "scikit-learn": "1.6.0",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "joblib": "1.4.2"
+  },
+  "controls": [
+    {
+      "file": "mix_1.json",
+      "strength_mpa": 22.49
+    },
+    {
+      "file": "mix_2.json",
+      "strength_mpa": 33.6
+    },
+    {
+      "file": "mix_3.json",
+      "strength_mpa": 74.62
+    }
+  ]
+}
